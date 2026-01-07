@@ -45,5 +45,3 @@ The QSVT circuit implements a polynomial transformation $P(x)$ on the singular v
 
 $$ \mathcal{C}_{Quantum} \approx O(\text{polylog}(N)) \quad \text{vs} \quad \mathcal{C}_{Classical} \approx O(N^3) $$
 
----
-*Created by Antigravity*
